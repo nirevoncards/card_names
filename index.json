@@ -27,9 +27,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/AE/geo_AE.zip",
-        "sha256": "92a4a0005aa23c932d2c476df71db3d0359a8e310e71ab3513b963b103e9fd58",
+        "sha256": "dfe97f9b93017438a4529242136040e17c2fc17531093dc272c66487851753ea",
         "schema": 2,
-        "updatedAt": "2026-11-24"
+        "updatedAt": "2026-12-07"
       }
     },
     {
