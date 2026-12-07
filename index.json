@@ -2532,9 +2532,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/SG/geo_SG.zip",
-        "sha256": "d29d1b0fca11a99624193f25709c6a9a54beb8408f4bdbbdedebf3cf6a38fd23",
+        "sha256": "a17bac85bd6531a71e4f8f3b87a6780faf9f1225b4936e47cb970e294db4dca9",
         "schema": 2,
-        "updatedAt": "2026-11-25"
+        "updatedAt": "2026-12-07"
       }
     },
     {
