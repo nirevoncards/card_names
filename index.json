@@ -267,9 +267,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/BJ/geo_BJ.zip",
-        "sha256": "f1257be554ed303e5ca38b9b1bf4532044af67412463a2a87ad84128de39c8b3",
+        "sha256": "5652a2f22d160ab91c1d3d776fff68e4be3f166c1e3dbad400af3251a6cc4979",
         "schema": 2,
-        "updatedAt": "2026-11-19"
+        "updatedAt": "2026-12-08"
       }
     },
     {
