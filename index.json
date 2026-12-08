@@ -1347,7 +1347,7 @@
       "compression": "zip",
       "geo": {
         "file": "geo/JE/geo_JE.zip",
-        "sha256": "636f281474d880c05f12088185f91b7d5919a8f9526a0e604caf4456b893e38e",
+        "sha256": "6be063272551ac2eb37f7e4e655da455bb0805cf7261235b7b740c356b0f8783",
         "schema": 2,
         "updatedAt": "2026-12-08"
       }
