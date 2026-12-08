@@ -1242,9 +1242,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/IL/geo_IL.zip",
-        "sha256": "f9b475c5ae77b84b7254614bae5c0d154934e1f6dd0008d144b7c3bedd98d961",
+        "sha256": "1cb8cf0ba6c422ca321434a4f1f6972815fa2e9a206faa66b3c670f32691f7a0",
         "schema": 2,
-        "updatedAt": "2026-12-07"
+        "updatedAt": "2026-12-08"
       }
     },
     {
