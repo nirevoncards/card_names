@@ -1602,9 +1602,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/LR/geo_LR.zip",
-        "sha256": "5376cc9b76b9a865ffac7c3ce70bc8ae371d31a989c81766a41b84a48d6c623b",
+        "sha256": "82f2225ed02ad919fba28d8acb49357c12e15bc5dfbb17602656074d45bf21bc",
         "schema": 2,
-        "updatedAt": "2026-11-18"
+        "updatedAt": "2026-12-10"
       }
     },
     {
