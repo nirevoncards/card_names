@@ -1107,9 +1107,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/GW/geo_GW.zip",
-        "sha256": "4bfc5f9381e48eb01384ec1d0d007ae222ab8e768071626595865aa421a85641",
+        "sha256": "717f72e3dc13d44e104aa84a6a39b4cf1bb2a73765e544e470ebfdcdcfa3054d",
         "schema": 2,
-        "updatedAt": "2026-11-18"
+        "updatedAt": "2026-12-09"
       }
     },
     {
