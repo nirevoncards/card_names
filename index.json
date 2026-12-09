@@ -1467,9 +1467,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/KM/geo_KM.zip",
-        "sha256": "108e77e5f4f97a26a1ca68115a2a56d535f2c72f6b1ed79fa7cea70013f1b01e",
+        "sha256": "568cd9f91b2e0c2a2d4d4c7686e14c7d91905071c4003fdf735f8daa0513e288",
         "schema": 2,
-        "updatedAt": "2026-11-18"
+        "updatedAt": "2026-12-09"
       }
     },
     {
