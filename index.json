@@ -987,9 +987,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/GH/geo_GH.zip",
-        "sha256": "ad38d47e94a379a608cf194ed3bc52387a478bce0d1d32ae7cdb1acd2c543095",
+        "sha256": "31be36d52cd4261f7a7f05c10e736ec4adea8f82097c62bf5ad6556dd239fa73",
         "schema": 2,
-        "updatedAt": "2026-11-18"
+        "updatedAt": "2026-12-09"
       }
     },
     {
