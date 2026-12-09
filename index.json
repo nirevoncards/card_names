@@ -807,9 +807,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/ET/geo_ET.zip",
-        "sha256": "c834cd412dd63a0856d88b8d099dd70d56c6915b2b1d5bbfac53009f9a11d3e4",
+        "sha256": "e534de8805f6e0530972800ec5c2fd0a4fe28eeaa7173822e6ddedf84b7fb965",
         "schema": 2,
-        "updatedAt": "2026-11-18"
+        "updatedAt": "2026-12-09"
       }
     },
     {
