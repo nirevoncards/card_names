@@ -87,9 +87,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/AO/geo_AO.zip",
-        "sha256": "d23e9e84619d5256383771ae74b8bc82f7c247029803df03f463c2c29d40bac5",
+        "sha256": "e66a7f36dcbc72b12964cc184953b70ac6a2c748d41371cb0f1c19c3a235b76e",
         "schema": 2,
-        "updatedAt": "2026-12-08"
+        "updatedAt": "2026-12-09"
       }
     },
     {
