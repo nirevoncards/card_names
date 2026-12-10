@@ -1407,7 +1407,7 @@
       "compression": "zip",
       "geo": {
         "file": "geo/KE/geo_KE.zip",
-        "sha256": "fe29fc63544525bdc97811d6dc784386b4d4d56654d6784a8c69a1154e59ddd0",
+        "sha256": "42955a9d460ac49c93493d0c3696856dde030d9c1160f10543673388448090f4",
         "schema": 2,
         "updatedAt": "2026-12-10"
       }
