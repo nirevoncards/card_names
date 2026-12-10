@@ -1062,9 +1062,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/GQ/geo_GQ.zip",
-        "sha256": "264d32ae34d5c319f3306a0e70c4db2f53e10908572dec6d469422ed38482b60",
+        "sha256": "d6cb8aed8ab54ebc32300ecbbfe90f18719cf80e5977ad606a6c39bf5b67bbf8",
         "schema": 2,
-        "updatedAt": "2026-12-09"
+        "updatedAt": "2026-12-10"
       }
     },
     {
