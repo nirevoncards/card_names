@@ -252,9 +252,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/BI/geo_BI.zip",
-        "sha256": "b9dfeeeeb14f7a02a7cf8d6ee32327f4f6ab45b46ffd1f0f809784b0ba0c7919",
+        "sha256": "1fc369d19147b6d759b359138f79ae452dfed622c4f68b994fea1d6020346eef",
         "schema": 2,
-        "updatedAt": "2026-12-09"
+        "updatedAt": "2026-12-10"
       }
     },
     {
