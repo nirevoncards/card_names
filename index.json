@@ -1182,9 +1182,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/HT/geo_HT.zip",
-        "sha256": "5273456d239e764929bd5c71e30f45d9af20cd628939bcfad538d5bbc79dbe59",
+        "sha256": "bd690bd4641c4b32b1e33c0607d76c5db42996de8c0002170f9b23e5a9de176d",
         "schema": 2,
-        "updatedAt": "2026-12-09"
+        "updatedAt": "2026-12-10"
       }
     },
     {
