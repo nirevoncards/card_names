@@ -762,9 +762,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/EG/geo_EG.zip",
-        "sha256": "942a122605543142931448c66465da890448473e548f184c395ab5b63f6da1ec",
+        "sha256": "bdade93a6136ec984c9a03eb186b587a14d307e5773bdf354570b7d9a36fac25",
         "schema": 2,
-        "updatedAt": "2026-12-09"
+        "updatedAt": "2026-12-10"
       }
     },
     {
