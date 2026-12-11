@@ -1692,9 +1692,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/MA/geo_MA.zip",
-        "sha256": "2889fecc54434b4c56462f7980bc9413397f7876b1ac6bf125922454af14b03c",
+        "sha256": "a4ab63a49acf5743edf89b0c5fbd2973281d628963fa7b2cb542aa24167ce8b4",
         "schema": 2,
-        "updatedAt": "2026-11-18"
+        "updatedAt": "2026-12-12"
       }
     },
     {
