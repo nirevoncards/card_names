@@ -717,9 +717,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/DZ/geo_DZ.zip",
-        "sha256": "9f36a8ffa6eeb696f2b1cb77dd5132675fe81b66d6942e10cfce93764b2fbf4b",
+        "sha256": "920257a24a5322e6c72046aa9891704fe0232252db658255e153e1b8f0c283d0",
         "schema": 2,
-        "updatedAt": "2026-12-10"
+        "updatedAt": "2026-12-11"
       }
     },
     {
