@@ -1962,9 +1962,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/MY/geo_MY.zip",
-        "sha256": "d48b0d54c414caf1185b78a8cb9205c117b61f5839e7edabfeb2cdfb6979b8ea",
+        "sha256": "32a8dbd10422be2921e703e82e8ee592f85586c14714bfb331b05383c40e8342",
         "schema": 2,
-        "updatedAt": "2026-12-10"
+        "updatedAt": "2026-12-11"
       }
     },
     {
