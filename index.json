@@ -537,9 +537,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/CM/geo_CM.zip",
-        "sha256": "2f91dd3cfcf8578527fa8afebd15360ee2b8acc05f5f4ab73d53afa376f8511f",
+        "sha256": "4be7afb421ae0df61248da9d9f3190eaeef8a7cd70329c1758fb34d8c6bce8c3",
         "schema": 2,
-        "updatedAt": "2026-12-10"
+        "updatedAt": "2026-12-11"
       }
     },
     {
