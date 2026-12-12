@@ -3162,9 +3162,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/ZW/geo_ZW.zip",
-        "sha256": "51a544510bd7d3ec80b7bda17632135e058a0bad7863a3421bc182133ed8330c",
+        "sha256": "6c37fea4a9d76153296f7ebd6fb3d3193e130b2085ccfaafda144815b85cbbe7",
         "schema": 2,
-        "updatedAt": "2026-10-17"
+        "updatedAt": "2026-12-12"
       }
     }
   ]
