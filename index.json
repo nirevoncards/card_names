@@ -1902,7 +1902,7 @@
       "compression": "zip",
       "geo": {
         "file": "geo/MU/geo_MU.zip",
-        "sha256": "622e59c40e21411821a285d0d2ff2dd5067e0dfd58928e07fb4f295b08a82a47",
+        "sha256": "6d31f30b43ec2561662d2ccecbc402e23b7148b9091ce4096962bf380f4ba78a",
         "schema": 2,
         "updatedAt": "2026-12-12"
       }
