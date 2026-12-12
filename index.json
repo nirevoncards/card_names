@@ -3132,9 +3132,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/ZA/geo_ZA.zip",
-        "sha256": "27fc9b18bc9e34b902bd0af86282c178b1af5c55af6cd97635624c538fc03dc0",
+        "sha256": "ff0cfca361f789e252f5cbdac5082e4a4ce69ee522b97968dccb36b479404ba7",
         "schema": 2,
-        "updatedAt": "2026-10-17"
+        "updatedAt": "2026-12-12"
       }
     },
     {
