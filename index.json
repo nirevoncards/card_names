@@ -42,9 +42,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/AF/geo_AF.zip",
-        "sha256": "e600cb8371cae54e595654ebca8c97e0ba9efe7398ed447487b0c568b21cb6f6",
+        "sha256": "728faa1a446ae3cd1f82f6f57cac55bef5c60c2af9f89d9496ca55fd6c241120",
         "schema": 2,
-        "updatedAt": "2026-10-17"
+        "updatedAt": "2026-12-13"
       }
     },
     {
