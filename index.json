@@ -2442,9 +2442,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/RW/geo_RW.zip",
-        "sha256": "033b707ba6cb4370eb194d9145b66af760478a9310bb3171ca158d8dca2696f1",
+        "sha256": "84b15e8039875feb98870f19484a802dd504ebc327dc17ac3693b23bec126d53",
         "schema": 2,
-        "updatedAt": "2026-10-17"
+        "updatedAt": "2026-12-12"
       }
     },
     {
