@@ -2937,9 +2937,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/UG/geo_UG.zip",
-        "sha256": "d61292785c8b1c2d3f506c405ed92326aabfe5d247ffa4cd4332476e7d708832",
+        "sha256": "09b4bf0af0b41a8dcf0848a00c612c22731522f0bef382fe924d557b06183133",
         "schema": 2,
-        "updatedAt": "2026-10-17"
+        "updatedAt": "2026-12-12"
       }
     },
     {
