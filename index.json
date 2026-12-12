@@ -1992,9 +1992,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/NA/geo_NA.zip",
-        "sha256": "ca1e5f6ccd5d947a2c12ee96dcc08aa58260dc177b0f0f9657ec5108880d6d54",
+        "sha256": "75136c1314e844972837789239ad69a177463c49df42666fecf551b1c92a88eb",
         "schema": 2,
-        "updatedAt": "2026-10-17"
+        "updatedAt": "2026-12-12"
       }
     },
     {
