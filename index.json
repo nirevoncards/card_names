@@ -672,9 +672,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/DJ/geo_DJ.zip",
-        "sha256": "a5e73c488e79c17808c0a3675e0b84cd793c001f0abe660faf7f03130170731c",
+        "sha256": "0642cce39e30f91dc90138b382f6ec56aec960e46291c8a82c98c1e225c45604",
         "schema": 2,
-        "updatedAt": "2026-12-11"
+        "updatedAt": "2026-12-12"
       }
     },
     {
