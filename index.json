@@ -2487,9 +2487,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/SC/geo_SC.zip",
-        "sha256": "a47787775a0376c230214fe17ce5757a4cc83451d55e8c394f827d10eba8a5ce",
+        "sha256": "306bed67a682b913b367b9f738010820226b19a1d9d6e73802f2afbf28c131b1",
         "schema": 2,
-        "updatedAt": "2026-10-17"
+        "updatedAt": "2026-12-12"
       }
     },
     {
