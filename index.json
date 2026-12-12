@@ -2037,9 +2037,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/NG/geo_NG.zip",
-        "sha256": "da35023d6282e14f5b05309a0f9e609c7a61d6faa5e30c4f37fb05df8b9a624e",
+        "sha256": "8baa47abad4c4e562c269d6f62c9ea3a8e75c511b25c1e9b5f521efbd8f0505b",
         "schema": 2,
-        "updatedAt": "2026-10-17"
+        "updatedAt": "2026-12-12"
       }
     },
     {
