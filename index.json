@@ -2742,9 +2742,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/TG/geo_TG.zip",
-        "sha256": "a09f08f39253dacb197f509b11cb0f1af6e77f8ced1ded885f59954b968768cb",
+        "sha256": "051a33612aa0823ef1cdbe1c52ee10608cd8fd970c918576cf454482e6ed2fa0",
         "schema": 2,
-        "updatedAt": "2026-10-17"
+        "updatedAt": "2026-12-12"
       }
     },
     {
