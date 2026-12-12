@@ -2652,9 +2652,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/SS/geo_SS.zip",
-        "sha256": "83f0f7fe82cd20b426689fae0d29251fa2af5478f15d679968079fb142491ecf",
+        "sha256": "f62985a2934488e858a9adb653c3040d7fc36e75311c6c1695759e3984243b3e",
         "schema": 2,
-        "updatedAt": "2026-10-17"
+        "updatedAt": "2026-12-12"
       }
     },
     {
