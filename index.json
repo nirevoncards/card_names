@@ -72,9 +72,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/AM/geo_AM.zip",
-        "sha256": "e8f9b43c0712ff3032acc61955cca4b52a5e5c697a381f9840b99788484470b4",
+        "sha256": "95ecf1fe616836523e1a34eec33d1735ce513bc1df6b5005aa1c99a039126431",
         "schema": 2,
-        "updatedAt": "2026-10-17"
+        "updatedAt": "2026-12-13"
       }
     },
     {
