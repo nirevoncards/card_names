@@ -2622,9 +2622,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/SO/geo_SO.zip",
-        "sha256": "52cb785036959b07dbbb858c1614a66836e104099294e9523e93fcf6862712bc",
+        "sha256": "d05ba8521362a86658dc71d3d42fcb48eba593f1edf38da02178889bbee58336",
         "schema": 2,
-        "updatedAt": "2026-10-17"
+        "updatedAt": "2026-12-12"
       }
     },
     {
