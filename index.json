@@ -1977,7 +1977,7 @@
       "compression": "zip",
       "geo": {
         "file": "geo/MZ/geo_MZ.zip",
-        "sha256": "56570adf4cdd1422a4efd1c046e82091caf7751fdb984e95c5cc6ed19ecc40d6",
+        "sha256": "5977b187261383dd3cac36c2cb664302bb5517d9404f9b5d729d618243e24893",
         "schema": 2,
         "updatedAt": "2026-12-12"
       }
