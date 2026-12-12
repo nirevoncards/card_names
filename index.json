@@ -2607,9 +2607,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/SN/geo_SN.zip",
-        "sha256": "662563bf78122c7c3d85c4dca3b0a1df6a1f9efe5092d2a687db1d7bde5fa648",
+        "sha256": "f57ab1813f2d5541cec2dca5ae4cdae81f4941fbf82f84791edb4a0b6385285b",
         "schema": 2,
-        "updatedAt": "2026-12-11"
+        "updatedAt": "2026-12-12"
       }
     },
     {
