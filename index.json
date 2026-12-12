@@ -1872,7 +1872,7 @@
       "compression": "zip",
       "geo": {
         "file": "geo/MR/geo_MR.zip",
-        "sha256": "8d0bd98770b800f0a334f2f738b7be802d60ee4e6984a99db5b1619e4138c70e",
+        "sha256": "1c1fb23f50de557cb0dedb2633ba333051b7be3a0a09ee33c08e0a52ba62e2b5",
         "schema": 2,
         "updatedAt": "2026-12-12"
       }
