@@ -2667,9 +2667,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/ST/geo_ST.zip",
-        "sha256": "fc15fe74d4d5f5fb5889161c3086a572ab481dd3ec0a6414f380b9522435eec9",
+        "sha256": "a480f9618a27341296b6e691deb52dcaea45b18b04dc0a8042d63611dd1e0c3b",
         "schema": 2,
-        "updatedAt": "2026-10-17"
+        "updatedAt": "2026-12-12"
       }
     },
     {
