@@ -2022,9 +2022,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/NE/geo_NE.zip",
-        "sha256": "cae066ff4270d780b0a8d7ffebf17d7e8a5f44737440b468afed6a37e3cffc3d",
+        "sha256": "c1b2ecbd52140cc553b72a0235f27a02845a487cb5591eccf21e0a1879737776",
         "schema": 2,
-        "updatedAt": "2026-10-17"
+        "updatedAt": "2026-12-12"
       }
     },
     {
