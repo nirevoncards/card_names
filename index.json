@@ -1677,7 +1677,7 @@
       "compression": "zip",
       "geo": {
         "file": "geo/LY/geo_LY.zip",
-        "sha256": "6235677e490932d8922cc44988ba223335a5e9fcc2823750327b9a0a671cbf2d",
+        "sha256": "8f708eaf9b5e4eb493ae617a1541edf3d1d52b50d9a55571bdb9ec0d4b0886be",
         "schema": 2,
         "updatedAt": "2026-12-12"
       }
