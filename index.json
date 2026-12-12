@@ -447,9 +447,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/CF/geo_CF.zip",
-        "sha256": "03ededf875f0824e17c86c4d48a45e2d9ecc1b2bd24eda50c1f8bb4c10be034d",
+        "sha256": "ea1300321d7a1cb65c8616345d88cf136ff872fb8c89922b66b7f422ac7dc2a6",
         "schema": 2,
-        "updatedAt": "2026-12-11"
+        "updatedAt": "2026-12-12"
       }
     },
     {
