@@ -1932,7 +1932,7 @@
       "compression": "zip",
       "geo": {
         "file": "geo/MW/geo_MW.zip",
-        "sha256": "b3cb3dc7461a47cc6c37764a4f5d24c2e4817b61f2fd93c46dfd28c98e817dad",
+        "sha256": "7c21d19665f637b941487d5243e25c86a43facb4d67e11c3b470084b64c12a47",
         "schema": 2,
         "updatedAt": "2026-12-12"
       }
