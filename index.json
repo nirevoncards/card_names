@@ -1752,7 +1752,7 @@
       "compression": "zip",
       "geo": {
         "file": "geo/MG/geo_MG.zip",
-        "sha256": "8f9869743a7d686f4d5a8aed0d0c5a291a280b8b5e86a4bd56e204608f70c684",
+        "sha256": "8be6481039f451dae92c576e6adbff8fb4fb02d2d6a10c5e96f4c09ba080c301",
         "schema": 2,
         "updatedAt": "2026-12-12"
       }
