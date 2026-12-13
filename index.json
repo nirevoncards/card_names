@@ -912,9 +912,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/GA/geo_GA.zip",
-        "sha256": "eb91b2e97072c38eb89241788668308152acfb13ad167e2aa3f984165136019d",
+        "sha256": "407d335e11722c05c714b3d2499729e9b68666e5e042f83e875237b8fc1628b5",
         "schema": 2,
-        "updatedAt": "2026-12-12"
+        "updatedAt": "2026-12-13"
       }
     },
     {
