@@ -1617,9 +1617,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/LS/geo_LS.zip",
-        "sha256": "8a0f5af5a16d563fc033260e375b994cf104bf76bd9e0147f3144d2ea1e0c8ff",
+        "sha256": "3c0675c210006a923782d902919ff5b70a98e89bc01f6f4fd568ca829f1e9702",
         "schema": 2,
-        "updatedAt": "2026-12-12"
+        "updatedAt": "2026-12-13"
       }
     },
     {
