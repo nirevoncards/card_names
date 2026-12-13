@@ -1032,9 +1032,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/GN/geo_GN.zip",
-        "sha256": "8f71af3ce501ac3abf09e754f6af1a1013f902bda9777eba0131916beeeb4b5c",
+        "sha256": "54f228ce347ec067f425b7a72a54d2ddbb5d6e9340feefc30fe07f80e003057d",
         "schema": 2,
-        "updatedAt": "2026-12-12"
+        "updatedAt": "2026-12-13"
       }
     },
     {
