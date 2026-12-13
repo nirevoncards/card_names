@@ -1017,7 +1017,7 @@
       "compression": "zip",
       "geo": {
         "file": "geo/GM/geo_GM.zip",
-        "sha256": "4e5394f17559f3d83d8c70b2307ab254d263151acdaa451255ada62729719dc8",
+        "sha256": "290568f4c3abc221015cbb15a190dbc0ddef34e86c5fa9d230538368f0bdfcaa",
         "schema": 2,
         "updatedAt": "2026-12-13"
       }
