@@ -432,9 +432,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/CD/geo_CD.zip",
-        "sha256": "3ff1d86766ef24912592e5ce533bffbc3b8468595b1be633abfdaf9ec3a1e66c",
+        "sha256": "f801090b989f94a099752fb7f3d67b4b29ed445a611d380eb670a509ae8603ce",
         "schema": 2,
-        "updatedAt": "2026-12-12"
+        "updatedAt": "2026-12-13"
       }
     },
     {
