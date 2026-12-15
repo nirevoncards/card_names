@@ -2457,9 +2457,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/SA/geo_SA.zip",
-        "sha256": "888c53f9e5b82b0bdb9c039acae659dffe11d9f151e7b5a88380b109dd7201a8",
+        "sha256": "f2e63ee147d83965ac446d1d492569cfbaf8ff600321ba488f8dc34d06b5c1aa",
         "schema": 2,
-        "updatedAt": "2026-12-13"
+        "updatedAt": "2026-12-15"
       }
     },
     {
