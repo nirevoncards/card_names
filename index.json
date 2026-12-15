@@ -702,9 +702,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/DO/geo_DO.zip",
-        "sha256": "5dd9acda5a47e319cba9f43d1d0b2257f5ae37668e84001df7bb74f2f3c27da2",
+        "sha256": "e4ce5bd0ac084572ca880e65523a9c623493cfdd363398a0261ae0e53b9544f6",
         "schema": 2,
-        "updatedAt": "2026-12-13"
+        "updatedAt": "2026-12-15"
       }
     },
     {
