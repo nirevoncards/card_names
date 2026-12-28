@@ -1227,9 +1227,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/IE/geo_IE.zip",
-        "sha256": "591111c59e953a64a71bb1491c02dc92304ba90988b470d9f1e18dbf0ce97c80",
+        "sha256": "932c705b8da8001826e03816f4ba0767010ac3a6ac8a70f67d7df30cab516d63",
         "schema": 2,
-        "updatedAt": "2026-12-15"
+        "updatedAt": "2026-12-28"
       }
     },
     {
