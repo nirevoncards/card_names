@@ -1512,9 +1512,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/KW/geo_KW.zip",
-        "sha256": "588be0799812fc38b8da6986d664daac49e47e3a4538c65a2af6310f70c34554",
+        "sha256": "293f703e347eecab62be4d9a7704cc8c123842e348516c96a21427b6887eedfa",
         "schema": 2,
-        "updatedAt": "2026-12-15"
+        "updatedAt": "2026-12-28"
       }
     },
     {
