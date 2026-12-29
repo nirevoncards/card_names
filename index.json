@@ -777,9 +777,9 @@
       "compression": "zip",
       "geo": {
         "file": "geo/ER/geo_ER.zip",
-        "sha256": "4bf0b06a5ced8c16ed38b45aae29943314ff8ac8180b78ae246c935a4ea46875",
+        "sha256": "b3ca4a6c449c8911500d5653475274aa9ecb3b2b1b7aec5d6a532b9b989d0131",
         "schema": 2,
-        "updatedAt": "2026-12-13"
+        "updatedAt": "2026-12-29"
       }
     },
     {
