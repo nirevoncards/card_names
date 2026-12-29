@@ -792,7 +792,7 @@
       "compression": "zip",
       "geo": {
         "file": "geo/ES/geo_ES.zip",
-        "sha256": "a6864cdc8cbd9ddb7c233697a901780fe844e5ec5b0b537ad727543ae6d246fd",
+        "sha256": "7366a103d10e1e4fa0f657d50eef43c46622eedd5166d14f48e87df2fb828f94",
         "schema": 2,
         "updatedAt": "2026-12-29"
       }
